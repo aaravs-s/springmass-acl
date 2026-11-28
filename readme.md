@@ -1,6 +1,6 @@
 # A Physics-Informed Digital Twin of an ACL Scaffold Analogue: Which Loading Protocols Make Hidden Stiffness and Damping Identifiable?
 
-The paper asks which loading test lets you recover a healing scaffold's hidden stiffness and damping from measured force and displacement. All data are synthetic.
+After ACL surgery, there's no direct way to measure how stiff the healing graft is. This project models a healing ACL scaffold as a spring–mass–damper whose stiffness and damping change as it recovers, and asks which loading test lets you recover those hidden properties from measured force and displacement. In simulation, stiffness was easy to recover under every test, but damping depended on the test: a slow ramp was 13–17 times worse than the best test, and force-sensor noise mattered more than displacement noise.
 
 ## Model
 
